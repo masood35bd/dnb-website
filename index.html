@@ -132,7 +132,7 @@ body.bn .kicker{letter-spacing:.02em}
 .lb .lbm{font-size:.78rem;opacity:.75;margin-left:14px}
 </style></head><body>
 <header class="top"><nav class="nav">
-<a class="brand" href="#home"><img src="icon-96.png" width="42" height="42" alt="" style="flex:none"><span><span id="brandT">Office Of The Additional Chief Engineer, Dam and Barrage</span><small id="brandS">Bangladesh Water Development Board</small></span></a>
+<a class="brand" href="#home"><img src="icon-96.png" width="42" height="42" alt="" style="flex:none"><span><span id="brandT">Office of the Addl. Chief Engineer, Dam and Barrage</span><small id="brandS">Bangladesh Water Development Board</small></span></a>
 <a class="l" href="#home" data-n="home">Home</a><a class="l" href="#barrages" data-n="Barrage">Barrages</a><a class="l" href="#rubber-dams" data-n="Rubber Dam">Rubber Dams</a><a class="l" href="#weirs" data-n="Weir">Weirs</a><a class="l" href="#compare" data-n="compare">Compare</a><a class="l" href="#summary" data-n="summary">Summary</a><div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="bn">বাংলা</button></div>
 </nav></header>
 <main id="app"></main>
@@ -177,12 +177,12 @@ const CROP={"Crop":"ফসল","Area pre (ha)":"এলাকা আগে (হ�
 const DIV={"Rangpur":"রংপুর","Rajshahi":"রাজশাহী","Dhaka":"ঢাকা","Mymensingh":"ময়মনসিংহ","Sylhet":"সিলেট","Chittagong":"চট্টগ্রাম","Chattogram":"চট্টগ্রাম","Khulna":"খুলনা","Barisal":"বরিশাল","Barishal":"বরিশাল"};
 
 function chrome(){document.documentElement.lang=L;document.body.classList.toggle("bn",L==="bn");
- $("#brandT").textContent=B("Office Of The Additional Chief Engineer, Dam and Barrage","অতিরিক্ত প্রধান প্রকৌশলীর দপ্তর, ড্যাম এন্ড ব্যারাজ");
+ $("#brandT").textContent=B("Office of the Addl. Chief Engineer, Dam and Barrage","অতিরিক্ত প্রধান প্রকৌশলীর দপ্তর, ড্যাম এন্ড ব্যারাজ");
  $("#brandS").textContent=B("Bangladesh Water Development Board","বাংলাদেশ পানি উন্নয়ন বোর্ড");
  const N={home:["Home","প্রথম পাতা"],Barrage:["Barrages","ব্যারাজ"],"Rubber Dam":["Rubber Dams","রাবার ড্যাম"],Weir:["Weirs","উইয়ার"],summary:["Summary","সারসংক্ষেপ"],compare:["Compare","তুলনা"]};
  document.querySelectorAll(".nav a.l").forEach(a=>a.textContent=N[a.dataset.n][L==="bn"?1:0]);
  document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===L));
- $("#foot").innerHTML=B('<b>Office Of The Additional Chief Engineer</b> · Dam and Barrage, Bangladesh Water Development Board.<br>Data: BWDB master inventory “Dam and Barrage Information” (v6, 19 Nov 2026), project briefs, design drawings and site photographs held by Dam and Barrage. Draft for internal review.',
+ $("#foot").innerHTML=B('<b>Office of the Addl. Chief Engineer</b> · Dam and Barrage, Bangladesh Water Development Board.<br>Data: BWDB master inventory “Dam and Barrage Information” (v6, 19 Nov 2026), project briefs, design drawings and site photographs held by Dam and Barrage. Draft for internal review.',
   '<b>অতিরিক্ত প্রধান প্রকৌশলীর দপ্তর</b> · ড্যাম এন্ড ব্যারাজ, বাংলাদেশ পানি উন্নয়ন বোর্ড।<br>তথ্যসূত্র: বাপাউবোর মাস্টার তালিকা “Dam and Barrage Information” (সংস্করণ ৬, ১৯ নভেম্বর ২০২৬), প্রকল্প পরিচিতি, নকশা ও ড্যাম এন্ড ব্যারাজে সংরক্ষিত সাইট আলোকচিত্র। অভ্যন্তরীণ পর্যালোচনার জন্য খসড়া।')}
 function setLang(l){L=l;try{localStorage.setItem("dnb-lang",l)}catch(e){}chrome();route(true)}
 
